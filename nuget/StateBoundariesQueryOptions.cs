@@ -11,7 +11,7 @@ namespace APIVerve.API.StateBoundaries
     public class StateBoundariesQueryOptions
     {
         /// <summary>
-        /// The 2 Letter State Code (e.g., CA)
+        /// The state: a two-letter code (CA) or the full name (California)
         /// </summary>
         [JsonProperty("state")]
         public string State { get; set; }

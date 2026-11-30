@@ -67,7 +67,7 @@ namespace APIVerve.API.StateBoundaries
         /// <summary>Validation rules for parameters</summary>
         private static readonly Dictionary<string, ValidationRule> _validationRules = new Dictionary<string, ValidationRule>
         {
-            { "state", new ValidationRule { Type = "string", Required = true, MinLength = 2, MaxLength = 2 } }
+            { "state", new ValidationRule { Type = "string", Required = true, MinLength = 2, MaxLength = 24 } }
         };
 
         /// <summary>Format validation patterns</summary>
