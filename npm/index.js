@@ -30,7 +30,7 @@ class stateboundariesWrapper {
         this.baseURL = 'https://api.apiverve.com/v1/stateboundaries';
 
         // Validation rules for parameters (generated from schema)
-        this.validationRules = {"state":{"type":"string","required":true,"minLength":2,"maxLength":2}};
+        this.validationRules = {"state":{"type":"string","required":true,"minLength":2,"maxLength":24}};
     }
 
     /**
