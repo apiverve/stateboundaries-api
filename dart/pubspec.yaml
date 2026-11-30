@@ -1,0 +1,16 @@
+name: apiverve_stateboundaries
+description: "State Boundaries provides GeoJSON data and Census identifiers for US states using a two-letter postal code. Responses include the state name, FIPS code, and GEOID; paid plans add border polygon coordinates and land area measurements."
+version: 1.2.7
+homepage: https://apiverve.com/marketplace/stateboundaries?utm_source=dart&utm_medium=referral&utm_content=homepage
+repository: https://github.com/apiverve/stateboundaries-api/tree/main/dart
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  http: ^1.1.0
+  http_parser: ^4.0.0
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
