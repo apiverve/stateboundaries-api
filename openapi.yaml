@@ -32,7 +32,7 @@ paths:
           schema:
             type: string
           required: true
-          description: The 2 Letter State Code (e.g., CA)
+          description: 'The state: a two-letter code (CA) or the full name (California)'
           example: CA
       responses:
         '200':
